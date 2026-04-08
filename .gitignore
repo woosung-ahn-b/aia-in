@@ -28,3 +28,6 @@ dify/results/
 
 # Workflow YML (auto-generated, large)
 dify/workflow/*.yml
+
+# Workflow files (contains secrets)
+workflow/
