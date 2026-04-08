@@ -1,0 +1,88 @@
+{
+  "metadata": {
+    "mode": "separate",
+    "prompt_version": "v1",
+    "model": "haiku",
+    "levels": [
+      "소"
+    ],
+    "timestamp": "2026-04-02T16:11:30.155238",
+    "total_samples": 10,
+    "elapsed_seconds": 217.8,
+    "accuracies": {
+      "소": 100.0
+    }
+  },
+  "results": [
+    {
+      "id": 62,
+      "stt_len": 942,
+      "pred_소": "카드",
+      "gt_소": "카드",
+      "correct_소": true
+    },
+    {
+      "id": 602,
+      "stt_len": 2000,
+      "pred_소": "계좌",
+      "gt_소": "계좌",
+      "correct_소": true
+    },
+    {
+      "id": 93,
+      "stt_len": 1601,
+      "pred_소": "계좌",
+      "gt_소": "계좌",
+      "correct_소": true
+    },
+    {
+      "id": 14,
+      "stt_len": 2000,
+      "pred_소": "자동이체 해지",
+      "gt_소": "자동이체 해지",
+      "correct_소": true
+    },
+    {
+      "id": 653,
+      "stt_len": 2000,
+      "pred_소": "없음",
+      "gt_소": "없음",
+      "correct_소": true
+    },
+    {
+      "id": 583,
+      "stt_len": 1699,
+      "pred_소": "없음",
+      "gt_소": "없음",
+      "correct_소": true
+    },
+    {
+      "id": 167,
+      "stt_len": 940,
+      "pred_소": "없음",
+      "gt_소": "없음",
+      "correct_소": true
+    },
+    {
+      "id": 610,
+      "stt_len": 2000,
+      "pred_소": "없음",
+      "gt_소": "없음",
+      "correct_소": true
+    },
+    {
+      "id": 64,
+      "stt_len": 671,
+      "pred_소": "없음",
+      "gt_소": "없음",
+      "correct_소": true
+    },
+    {
+      "id": 345,
+      "stt_len": 1231,
+      "pred_소": "없음",
+      "gt_소": "없음",
+      "correct_소": true
+    }
+  ]
+}

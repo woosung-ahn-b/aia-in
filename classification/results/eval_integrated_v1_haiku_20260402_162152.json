@@ -1,0 +1,152 @@
+{
+  "metadata": {
+    "mode": "integrated",
+    "prompt_version": "v1",
+    "model": "haiku",
+    "levels": [
+      "대",
+      "중",
+      "소"
+    ],
+    "timestamp": "2026-04-02T16:21:52.247235",
+    "total_samples": 10,
+    "elapsed_seconds": 276.7,
+    "accuracies": {
+      "대": 90.0,
+      "중": 70.0,
+      "소": 100.0
+    }
+  },
+  "results": [
+    {
+      "id": 62,
+      "stt_len": 942,
+      "pred_대": "변경관련",
+      "gt_대": "변경관련",
+      "correct_대": true,
+      "pred_중": "납입방법",
+      "gt_중": "납입방법",
+      "correct_중": true,
+      "pred_소": "카드",
+      "gt_소": "카드",
+      "correct_소": true
+    },
+    {
+      "id": 602,
+      "stt_len": 2000,
+      "pred_대": "변경관련",
+      "gt_대": "변경관련",
+      "correct_대": true,
+      "pred_중": "납입방법",
+      "gt_중": "납입방법",
+      "correct_중": true,
+      "pred_소": "계좌",
+      "gt_소": "계좌",
+      "correct_소": true
+    },
+    {
+      "id": 93,
+      "stt_len": 1601,
+      "pred_대": "변경관련",
+      "gt_대": "변경관련",
+      "correct_대": true,
+      "pred_중": "납입방법",
+      "gt_중": "납입방법",
+      "correct_중": true,
+      "pred_소": "계좌",
+      "gt_소": "계좌",
+      "correct_소": true
+    },
+    {
+      "id": 14,
+      "stt_len": 2000,
+      "pred_대": "변경관련",
+      "gt_대": "변경관련",
+      "correct_대": true,
+      "pred_중": "납입방법",
+      "gt_중": "납입방법",
+      "correct_중": true,
+      "pred_소": "자동이체 해지",
+      "gt_소": "자동이체 해지",
+      "correct_소": true
+    },
+    {
+      "id": 653,
+      "stt_len": 2000,
+      "pred_대": "일반 상담",
+      "gt_대": "일반 상담",
+      "correct_대": true,
+      "pred_중": "명의변경 관련 문의",
+      "gt_중": "명의변경 관련 문의",
+      "correct_중": true,
+      "pred_소": "없음",
+      "gt_소": "없음",
+      "correct_소": true
+    },
+    {
+      "id": 583,
+      "stt_len": 1699,
+      "pred_대": "보험금청구상담",
+      "gt_대": "보험금청구상담",
+      "correct_대": true,
+      "pred_중": "보장 및 접수 문의（사고 발생후/입원수술예정）",
+      "gt_중": "보험금지급관련",
+      "correct_중": false,
+      "pred_소": "없음",
+      "gt_소": "없음",
+      "correct_소": true
+    },
+    {
+      "id": 167,
+      "stt_len": 940,
+      "pred_대": "호전환",
+      "gt_대": "호전환",
+      "correct_대": true,
+      "pred_중": "메모전달_계약해지",
+      "gt_중": "긴급건 외",
+      "correct_중": false,
+      "pred_소": "없음",
+      "gt_소": "없음",
+      "correct_소": true
+    },
+    {
+      "id": 610,
+      "stt_len": 2000,
+      "pred_대": "제지급요청",
+      "gt_대": "제지급요청",
+      "correct_대": true,
+      "pred_중": "해지환급금",
+      "gt_중": "해지환급금",
+      "correct_중": true,
+      "pred_소": "없음",
+      "gt_소": "없음",
+      "correct_소": true
+    },
+    {
+      "id": 64,
+      "stt_len": 671,
+      "pred_대": "변경관련",
+      "gt_대": "변경관련",
+      "correct_대": true,
+      "pred_중": "주소/전화번호",
+      "gt_중": "주소/전화번호",
+      "correct_중": true,
+      "pred_소": "없음",
+      "gt_소": "없음",
+      "correct_소": true
+    },
+    {
+      "id": 345,
+      "stt_len": 1231,
+      "pred_대": "일반 상담",
+      "gt_대": "기타문의",
+      "correct_대": false,
+      "pred_중": "부활청약 관련 문의",
+      "gt_중": "기타",
+      "correct_중": false,
+      "pred_소": "없음",
+      "gt_소": "없음",
+      "correct_소": true
+    }
+  ]
+}

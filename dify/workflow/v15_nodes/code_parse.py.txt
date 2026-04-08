@@ -1,0 +1,27 @@
+import re
+
+def main(main_result: str, sub_result: str, detail_result: str) -> dict:
+    def clean(val):
+        if not val:
+            return ""
+        val = re.sub(r'<think>.*?</think>', '', val, flags=re.DOTALL).strip()
+        for line in val.split("\n"):
+            line = line.strip()
+            if line and not line.startswith(("#", "(", "*", "-")):
+                val = line
+                break
+        val = re.sub(r'[\[\]"\'`.]', '', val).strip()
+        val = re.sub(r'^\d+\.?\s*', '', val).strip()
+        return val
+
+    main_cat = clean(main_result)
+    sub_cat = clean(sub_result)
+    detail_cat = clean(detail_result) or "없음"
+
+    return {
+        "result": {
+            "mainCategory": main_cat,
+            "subCategory": sub_cat,
+            "detailCategory": detail_cat
+        }
+    }
